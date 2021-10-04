@@ -4,7 +4,7 @@ Welcome to the DiscordWebhooksOnWebsites wiki!
 
 * At first the user will insert his name in the first input field.
 * Then the user will type the message he wants to send to you on the big text area
-* and then they will press the send button and the message will come to you through discord.
+* and then he will press the send button and the message will come to you through discord.
 
 like this!
 

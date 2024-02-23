@@ -8,4 +8,4 @@ Welcome to the DiscordWebhooksOnWebsites wiki!
 
 like this!
 
-![](https://cdn.discordapp.com/attachments/762293239519903764/894589418961272852/unknown.png)
+![Screenshot 2024-02-23 233154](https://github.com/gelis07/WebhooksOnWebsites/assets/68599597/cdd4b21c-640b-470a-8130-f1c36f8990b8)
